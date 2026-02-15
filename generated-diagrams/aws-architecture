@@ -1,0 +1,13 @@
+digraph "AWS 2-Tier Architecture" {
+	graph [fontcolor="#2D3436" fontname="Sans-Serif" fontsize=15 label="AWS 2-Tier Architecture" nodesep=0.60 pad=2.0 rankdir=LR ranksep=0.75 splines=ortho]
+	node [fixedsize=true fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13 height=1.4 imagescale=true labelloc=b shape=box style=rounded width=1.4]
+	edge [color="#7B8894"]
+	c081be6693044d44bed53adad8caa080 [label=User height=1.9 image="/Users/samirsharan/.cache/uv/archive-v0/8F3CLyewz1nTbt270JTtD/lib/python3.10/site-packages/resources/aws/general/user.png" shape=none]
+	subgraph "cluster_VPC (10.0.0.0/16)" {
+		graph [bgcolor="#E5F5FD" fontname="Sans-Serif" fontsize=12 label="VPC (10.0.0.0/16)" labeljust=l pencolor="#AEB6BE" rankdir=LR shape=box style=rounded]
+		"23f6344787aa4f10a29ccc50454b8d79" [label="Internet Gateway" height=1.9 image="/Users/samirsharan/.cache/uv/archive-v0/8F3CLyewz1nTbt270JTtD/lib/python3.10/site-packages/resources/aws/network/internet-gateway.png" shape=none]
+		subgraph "cluster_Web Tier Subnet (10.0.1.0/24)" {
+			graph [bgcolor="#EBF3E7" fontname="Sans-Serif" fontsize=12 label="Web Tier Subnet (10.0.1.0/24)" labeljust=l pencolor="#AEB6BE" rankdir=LR shape=box style=rounded]
+		}
+	}
+}

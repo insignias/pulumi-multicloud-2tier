@@ -1,0 +1,4 @@
+name: pulumi-multicloud-2tier
+runtime: nodejs
+description: Production-style multicloud 2-tier architecture
+main: src/index.ts

@@ -1,0 +1,9 @@
+config:
+  app:env: dev
+  app:cloudProvider: azure
+  app:azureLocation: westus2
+  app:vnetCidr: 10.10.0.0/16
+  app:webSubnetCidr: 10.10.1.0/24
+  app:appSubnetCidr: 10.10.2.0/24
+  app:vmSize: Standard_B2ps_v2
+  app:allowedSshCidr: 0.0.0.0/0  # Replace with your IP, e.g., 203.0.113.45/32
